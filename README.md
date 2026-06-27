@@ -51,7 +51,7 @@ This is a system designed to automate invoice processing using modern OCR and de
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/bilalhameed248/Invoice-Intelligence-With-Learning-Loop.git
+git clone https://github.com/amarnathamuda-cell/Invoice-Intelligence-With-Learning-Loop.git
 cd Teera_ai
 ```
 
